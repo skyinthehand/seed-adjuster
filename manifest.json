@@ -1,0 +1,9 @@
+{
+  "formatVersion": 1,
+  "generatedAt": "2026-12-05T00:45:41Z",
+  "coveragePeriod": {
+    "from": "2021-12-06T00:45:23Z",
+    "to": "2026-12-05T00:45:41Z"
+  },
+  "parquetUrl": "https://raw.githubusercontent.com/skyinthehand/seed-adjuster/published-index/match-index.parquet"
+}
